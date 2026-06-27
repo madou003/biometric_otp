@@ -1,0 +1,22 @@
+# Dependencies
+node_modules
+
+# Build
+dist
+
+# Local env
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Python cache and virtual env
+__pycache__/
+.venv/
+
+# Local SQL Server data files
+*.mdf
+*.ldf

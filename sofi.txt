@@ -1,0 +1,31 @@
+etape1:
+temchi lil powershell:
+*cd path mte3ek
+*sqllocaldb create MyInstance
+*sqllocaldb start MyInstance
+etape 2:
+todkhel ssms:  s
+*erver name: (localdb)\MyInstance
+*windows authentification
+etape3:
+right click database + attach + add fichier.mdf
+-------------------------------------
+ken theb tzid tables:
+new querry tal9aha mn fou9
+ekteb code sql
+----------------------------------
+conncetion database kifech ?
+asna3 fichier api bl python yorbet bin base de donnes wl backend
+hedhi lconnection mtaa data base bl python
+def get_db_connection():
+    try:
+        conn_str = (
+            r'DRIVER={ODBC Driver 17 for SQL Server};'
+            r'SERVER=np:\\.\pipe\LOCALDB#3175037C\tsql\query;'
+            r'DATABASE=DataFlow;'
+            r'Trusted_Connection=yes;'
+        )
+        return pyodbc.connect(conn_str)
+    except Exception as e:
+        print(f"[DB CONNECTION ERROR] {e}")
+        raise
